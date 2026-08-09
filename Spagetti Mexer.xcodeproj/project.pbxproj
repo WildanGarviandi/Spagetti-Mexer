@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		72BB64F8302A69AE0029D217 /* Logging in Frameworks */ = {isa = PBXBuildFile; productRef = 72BB64F7302A69AE0029D217 /* Logging */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		7249B65930291CB600808D6D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				72BB64F8302A69AE0029D217 /* Logging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = "Spagetti Mexer";
 			packageProductDependencies = (
+				72BB64F7302A69AE0029D217 /* Logging */,
 			);
 			productName = "Spagetti Mexer";
 			productReference = 7249B64B30291CB600808D6D /* Spagetti Mexer.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 7249B64230291CB600808D6D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				72BB64F6302A69AE0029D217 /* XCRemoteSwiftPackageReference "swift-log" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7249B64C30291CB600808D6D /* Products */;
 			projectDirPath = "";
@@ -563,6 +572,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		72BB64F6302A69AE0029D217 /* XCRemoteSwiftPackageReference "swift-log" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-log";
+			requirement = {
+				kind = exactVersion;
+				version = 1.15.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		72BB64F7302A69AE0029D217 /* Logging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 72BB64F6302A69AE0029D217 /* XCRemoteSwiftPackageReference "swift-log" */;
+			productName = Logging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7249B64330291CB600808D6D /* Project object */;
 }
